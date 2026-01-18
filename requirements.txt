@@ -1,0 +1,12 @@
+chromadb
+langchain
+langchain-community
+langchain-deepseek
+langchain-huggingface
+faiss-cpu
+pypdf
+python-dotenv
+requests
+pydantic-settings
+sentence-transformers
+streamlit
