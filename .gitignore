@@ -1,0 +1,7 @@
+.env
+faiss_db/
+docs/
+__pycache__/
+*.pyc
+.DS_Store
+venv/
